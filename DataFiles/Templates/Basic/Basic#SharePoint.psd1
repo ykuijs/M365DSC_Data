@@ -50,12 +50,14 @@
             }
             TenantCdnEnabled      = @(
                 @{
-                    CdnType = 'Public'
-                    Enable  = $False
+                    UniqueId = 'Public'
+                    CdnType  = 'Public'
+                    Enable   = $False
                 }
                 @{
-                    CdnType = 'Private'
-                    Enable  = $False
+                    UniqueId = 'Private'
+                    CdnType  = 'Private'
+                    Enable   = $False
                 }
             )
             TenantSettings        = @{
