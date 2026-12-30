@@ -154,6 +154,7 @@
             }
             OwaMailboxPolicy      = @(
                 @{
+                    UniqueId                                             = 'OwaMailboxPolicy-Default'
                     Name                                                 = 'OwaMailboxPolicy-Default'
                     ActionForUnknownFileAndMIMETypes                     = 'Allow'
                     ActiveSyncIntegrationEnabled                         = $true

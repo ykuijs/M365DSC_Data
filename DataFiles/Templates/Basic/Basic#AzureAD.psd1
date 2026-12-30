@@ -50,7 +50,6 @@
                     )
                     FeatureSettings       = @{
                         DisplayLocationInformationRequiredState = @{
-                            excludetarget = @()
                             IncludeTarget = @{
                                 Id         = 'all_users'
                                 TargetType = 'group'
@@ -58,7 +57,6 @@
                             State         = 'enabled'
                         }
                         NumberMatchingRequiredState             = @{
-                            excludetarget = @()
                             IncludeTarget = @{
                                 Id         = 'all_users'
                                 TargetType = 'group'
@@ -66,7 +64,6 @@
                             State         = 'enabled'
                         }
                         CompanionAppAllowedState                = @{
-                            excludetarget = @()
                             IncludeTarget = @{
                                 Id         = 'all_users'
                                 TargetType = 'group'
@@ -74,7 +71,6 @@
                             State         = 'enabled'
                         }
                         DisplayAppInformationRequiredState      = @{
-                            excludetarget = @()
                             IncludeTarget = @{
                                 Id         = 'all_users'
                                 TargetType = 'group'
